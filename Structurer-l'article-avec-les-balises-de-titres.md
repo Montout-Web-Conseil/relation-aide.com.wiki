@@ -1,0 +1,3 @@
+- Titre 1 : pour un titre de premier niveau
+- Titre 2 : pour un titre de second niveau (en dessous du niveau précédent)
+- etc.
