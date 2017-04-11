@@ -3,7 +3,7 @@
 > Voici **une** méthode
 
 ## On cherche à avoir **uniquement** le texte
-- Il faut supprimer les espaces, les tabulations, les espaces
+- Il faut supprimer les espaces, les tabulations, les symboles
 ![screenshot-www empreinte-formations fr-2017-03-30-20-37-18](https://cloud.githubusercontent.com/assets/25818740/24526083/0390fecc-159d-11e7-95e5-7fa713964dc6.png)
 - On supprime les sauts de lignes pour être sûr qu'il n'y pas de caractère caché
 ![screenshot-www empreinte-formations fr-2017-03-30-20-40-52](https://cloud.githubusercontent.com/assets/25818740/24526080/038edf02-159d-11e7-87e4-c9717bb44b1e.png)
