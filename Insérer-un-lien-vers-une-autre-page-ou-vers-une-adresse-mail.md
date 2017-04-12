@@ -4,6 +4,8 @@
 ## à ce texte
 ![screenshot-www empreinte-formations fr-2017-04-12-13-41-46](https://cloud.githubusercontent.com/assets/25818740/24956025/1db0ecca-1f86-11e7-84fb-9ee016d58dd9.png)
 
+***
+# Méthode
 - Sélectionner et copier le lien
     - soit dans la phrase
 ![screenshot-relation-aide com-2017-04-12-10-53-35](https://cloud.githubusercontent.com/assets/25818740/24956035/24b08cd8-1f86-11e7-8abb-c6fe49a8f945.png)
